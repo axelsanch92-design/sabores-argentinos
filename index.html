@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabores Argentinos - Restaurante</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .whatsapp-float { animation: pulse 2s infinite; }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- HEADER -->
+  <header class="fixed w-full top-0 bg-white shadow z-50">
+    <nav class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-sky-600">Sabores Argentinos</h1>
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1">
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+      </button>
+      <ul id="menu" class="hidden md:flex gap-6 text-lg font-semibold">
+        <li><a href="#inicio" class="hover:text-sky-600">Inicio</a></li>
+        <li><a href="#destacados" class="hover:text-sky-600">Destacados</a></li>
+        <li><a href="#menu-carta" class="hover:text-sky-600">Menú</a></li>
+        <li><a href="#reservas" class="hover:text-sky-600">Reservas</a></li>
+        <li><a href="#ubicacion" class="hover:text-sky-600">Ubicación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section id="inicio" class="h-screen bg-cover bg-center flex flex-col justify-center items-center text-white text-center" style="background-image: url('https://images.unsplash.com/photo-1601924579440-29c9f2e845d1?auto=format&fit=crop&w=1500&q=80');">
+    <div class="bg-black bg-opacity-50 p-6 rounded">
+      <h2 class="text-5xl font-bold mb-4">Auténtico Sabor Argentino</h2>
+      <p class="text-xl mb-6">Parrilladas, empanadas y vinos seleccionados.</p>
+      <div class="space-x-4">
+        <a href="#menu-carta" class="bg-sky-500 hover:bg-sky-600 text-white px-6 py-3 rounded">Ver Menú</a>
+        <a href="#reservas" class="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded">Reservar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTACADOS -->
+  <section id="destacados" class="py-16 bg-sky-50">
+    <div class="container mx-auto text-center">
+      <h3 class="text-4xl font-bold text-sky-700 mb-10">Platos Destacados</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=900&q=80" class="rounded-t-lg h-56 w-full object-cover" alt="Asado Criollo">
+          <div class="p-4">
+            <h4 class="text-2xl font-semibold text-sky-600">Asado Criollo</h4>
+            <p class="text-gray-600 mt-2">Corte argentino a la parrilla, con chimichurri y guarnición.</p>
+            <p class="text-yellow-600 font-bold mt-2">$9500</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1603565816030-6b768905f21e?auto=format&fit=crop&w=900&q=80" class="rounded-t-lg h-56 w-full object-cover" alt="Empanadas Salteñas">
+          <div class="p-4">
+            <h4 class="text-2xl font-semibold text-sky-600">Empanadas Salteñas</h4>
+            <p class="text-gray-600 mt-2">Masa crujiente con relleno de carne cortada a cuchillo, estilo salteño.</p>
+            <p class="text-yellow-600 font-bold mt-2">$1500</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1679327682550-3fa833ca6122?auto=format&fit=crop&w=900&q=80" class="rounded-t-lg h-56 w-full object-cover" alt="Milanesa Napolitana">
+          <div class="p-4">
+            <h4 class="text-2xl font-semibold text-sky-600">Milanesa Napolitana</h4>
+            <p class="text-gray-600 mt-2">Milanesa de carne con salsa, jamón y queso fundido, acompañada de papas fritas.</p>
+            <p class="text-yellow-600 font-bold mt-2">$7800</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section id="menu-carta" class="py-16">
+    <div class="container mx-auto text-center">
+      <h3 class="text-4xl font-bold text-sky-700 mb-10">Nuestra Carta</h3>
+      <div class="grid md:grid-cols-2 gap-10 text-left">
+        <div>
+          <h4 class="text-2xl font-bold text-yellow-600 mb-4">Entradas</h4>
+          <ul class="space-y-2">
+            <li>Empanadas de Carne — $1500</li>
+            <li>Provoleta — $3000</li>
+            <li>Choripán con Chimichurri — $2500</li>
+            <li>Picada Argentina (para 2) — $6500</li>
+            <li>Ensalada Caprese — $3800</li>
+          </ul>
+          <h4 class="text-2xl font-bold text-yellow-600 mt-8 mb-4">Platos Principales</h4>
+          <ul class="space-y-2">
+            <li>Asado de Tira — $9500</li>
+            <li>Bondiola a la Miel — $8800</li>
+            <li>Milanesa Napolitana — $7800</li>
+            <li>Locro Criollo — $7200</li>
+            <li>Ravioles Caseros — $7000</li>
+            <li>Ñoquis con Salsa Bolognesa — $6800</li>
+          </ul>
+          <h4 class="text-2xl font-bold text-yellow-600 mt-8 mb-4">Postres</h4>
+          <ul class="space-y-2">
+            <li>Flan Casero con Dulce de Leche — $3000</li>
+            <li>Panqueque de Dulce de Leche — $3500</li>
+            <li>Helado Artesanal — $2800</li>
+            <li>Tiramisú — $3800</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-2xl font-bold text-yellow-600 mb-4">Bebidas</h4>
+          <ul class="space-y-2">
+            <li>Vino Malbec — $6000</li>
+            <li>Vino Cabernet Sauvignon — $6200</li>
+            <li>Cerveza Artesanal — $3500</li>
+            <li>Fernet con Cola — $3200</li>
+            <li>Agua o Gaseosa — $1500</li>
+            <li>Café Espresso — $1200</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVAS -->
+  <section id="reservas" class="py-16 bg-sky-50">
+    <div class="container mx-auto text-center">
+      <h3 class="text-4xl font-bold text-sky-700 mb-8">Reservas</h3>
+      <form id="form-reserva" class="max-w-lg mx-auto bg-white p-8 rounded shadow">
+        <input type="text" id="nombre" placeholder="Nombre completo" class="w-full border p-2 mb-4 rounded" required>
+        <input type="tel" id="telefono" placeholder="Teléfono" class="w-full border p-2 mb-4 rounded" required>
+        <input type="datetime-local" id="fecha" class="w-full border p-2 mb-4 rounded" required>
+        <input type="number" id="personas" placeholder="Número de personas" class="w-full border p-2 mb-4 rounded" required>
+        <select id="tipo" class="w-full border p-2 mb-4 rounded">
+          <option value="normal">Normal</option>
+          <option value="vip">VIP</option>
+        </select>
+        <textarea id="notas" placeholder="Notas adicionales..." class="w-full border p-2 mb-4 rounded"></textarea>
+        <button type="submit" class="bg-sky-500 hover:bg-sky-600 text-white px-6 py-2 rounded">Enviar Reserva</button>
+        <p id="mensaje" class="mt-4 text-sky-600 font-semibold"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section id="ubicacion" class="py-16">
+    <div class="container mx-auto text-center">
+      <h3 class="text-4xl font-bold text-sky-700 mb-8">Ubicación y Horarios</h3>
+      <div class="mb-6">
+        <iframe src="https://www.google.com/maps?q=Buenos+Aires+1660,+Posadas,+Misiones,+Argentina&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <p><strong>Dirección:</strong> Buenos Aires 1660, Posadas, Misiones</p>
+      <p><strong>Horario:</strong> Lunes a Domingo — 12:00 a 00:00 hs</p>
+      <p><strong>Teléfono:</strong> +54 9 376 477 8148</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-sky-700 text-white py-6">
+    <div class="container mx-auto text-center">
+      <p>© 2025 Sabores Argentinos | Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN WHATSAPP -->
+  <a href="https://wa.me/5493764778148" target="_blank"
+     class="whatsapp-float fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition">
+     🟢
+  </a>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const scriptURL = "https://script.google.com/macros/s/AKfycbzKVMU5UCSlzITMUZxRX179ZgT_Vy2L-SHccvBdMCHIxdIE8D91em01pDkjo1ji0NFL/exec";
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    const form = document.getElementById('form-reserva');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const fecha = document.getElementById('fecha').value;
+      const personas = document.getElementById('personas').value;
+      const tipo = document.getElementById('tipo').value;
+      const notas = document.getElementById('notas').value.trim();
+      const mensaje = document.getElementById('mensaje');
+      if (!nombre || !telefono || !fecha || !personas) {
+        mensaje.textContent = "Por favor, completá todos los campos obligatorios.";
+        mensaje.classList.add("text-red-500");
+        return;
+      }
+      fetch(scriptURL, { method: "POST", body: JSON.stringify({ nombre, telefono, fecha, personas, tipo, notas }) })
+      .then(() => {
+        mensaje.textContent = "Reserva guardada y enviada correctamente.";
+        mensaje.classList.remove("text-red-500");
+        const texto = encodeURIComponent(
+          `Hola! Soy ${nombre}. Quiero hacer una reserva ${tipo.toUpperCase()} el ${fecha} para ${personas} personas. Tel: ${telefono}. ${notas ? "Notas: " + notas : ""}`
+        );
+        window.open(`https://wa.me/5493764778148?text=${texto}`, "_blank");
+        form.reset();
+      }).catch(() => {
+        mensaje.textContent = "Error al enviar la reserva.";
+        mensaje.classList.add("text-red-500");
+      });
+    });
+  </script>
+
+</body>
+</html>
